@@ -57,22 +57,32 @@ if ($user['role'] === 'admin') {
 ?>
 
 <!-- ========== TOP NAVBAR ========== -->
-<nav class="navbar navbar-dark bg-dark sticky-top px-3">
+<nav class="navbar navbar-main navbar-light sticky-top px-3">
     <div class="d-flex align-items-center gap-2">
-        <button class="btn btn-sm btn-outline-secondary d-lg-none"
+        <button class="btn btn-sm d-lg-none"
+                style="border-color:var(--pk-300);color:var(--pk-600);"
                 type="button" data-bs-toggle="offcanvas"
                 data-bs-target="#sidebarOffcanvas">
             <i class="bi bi-list"></i>
         </button>
-        <a class="navbar-brand fw-bold mb-0" href="<?= BASE_URL ?>/index.php">
-            <i class="bi bi-journal-bookmark-fill text-primary me-1"></i>
+        <a class="navbar-brand fw-bold mb-0 d-flex align-items-center gap-2"
+           href="<?= BASE_URL ?>/index.php">
+            <img src="<?= BASE_URL ?>/assets/images/ตราโรงเรียนวัดโคกเพลาะ.jpg"
+                 alt="ตราโรงเรียนวัดโคกเพลาะ"
+                 style="height:42px;width:42px;object-fit:contain;"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='inline-block';">
+            <i class="bi bi-journal-bookmark-fill"
+               style="color:var(--pk-500);display:none;"></i>
             <?= APP_NAME ?>
         </a>
     </div>
 
     <div class="d-flex align-items-center gap-3">
         <!-- Notification Bell -->
-        <a href="<?= BASE_URL ?>/notifications.php" class="text-white position-relative" title="การแจ้งเตือน">
+        <a href="<?= BASE_URL ?>/notifications.php"
+           class="position-relative"
+           style="color:var(--pk-500);"
+           title="การแจ้งเตือน">
             <i class="bi bi-bell-fill fs-5"></i>
             <?php if ($unreadCount > 0): ?>
                 <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size:.65rem;">
@@ -83,19 +93,20 @@ if ($user['role'] === 'admin') {
 
         <!-- User Dropdown -->
         <div class="dropdown">
-            <button class="btn btn-sm btn-outline-light dropdown-toggle" type="button"
-                    data-bs-toggle="dropdown">
+            <button class="btn btn-sm dropdown-toggle fw-semibold"
+                    style="background:var(--pk-100);border-color:var(--pk-300);color:var(--pk-700);"
+                    type="button" data-bs-toggle="dropdown">
                 <i class="bi bi-person-circle me-1"></i>
                 <?= h($user['full_name']) ?>
             </button>
-            <ul class="dropdown-menu dropdown-menu-end">
-                <li><span class="dropdown-item-text text-muted small">
+            <ul class="dropdown-menu dropdown-menu-end shadow-sm" style="border-color:var(--pk-200);">
+                <li><span class="dropdown-item-text small" style="color:var(--pk-600);">
                     <i class="bi bi-shield-check me-1"></i>
                     <?= h($user['role']) ?>
                 </span></li>
-                <li><hr class="dropdown-divider"></li>
+                <li><hr class="dropdown-divider" style="border-color:var(--pk-200);"></li>
                 <li><a class="dropdown-item" href="<?= BASE_URL ?>/profile.php">
-                    <i class="bi bi-person me-2"></i>โปรไฟล์
+                    <i class="bi bi-person me-2" style="color:var(--pk-500)"></i>โปรไฟล์
                 </a></li>
                 <li><a class="dropdown-item text-danger" href="<?= BASE_URL ?>/logout.php">
                     <i class="bi bi-box-arrow-right me-2"></i>ออกจากระบบ

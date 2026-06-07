@@ -94,6 +94,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>เข้าสู่ระบบ — <?= APP_NAME ?></title>
+    <!-- Google Font: K2D -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=K2D:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+          rel="stylesheet">
+
     <link rel="stylesheet"
           href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
           integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
@@ -101,9 +107,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <link rel="stylesheet"
           href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <style>
-        body        { background: linear-gradient(135deg, #1a237e 0%, #0d47a1 100%); min-height: 100vh; }
-        .login-card { border: 0; border-radius: 1rem; box-shadow: 0 1rem 3rem rgba(0,0,0,.3); }
-        .login-logo { font-size: 3rem; color: #0d6efd; }
+        * { font-family: 'K2D', sans-serif; }
+        body        { background: linear-gradient(135deg, #be185d 0%, #9d174d 50%, #831843 100%); min-height: 100vh; }
+        .login-card { border: 0; border-radius: 1.25rem; box-shadow: 0 1rem 3rem rgba(131,24,67,.35); }
+        .login-logo { font-size: 3rem; color: #db2777; }
+        .btn-primary { background-color: #db2777; border-color: #db2777; }
+        .btn-primary:hover { background-color: #be185d; border-color: #be185d; }
+        .form-control:focus { border-color: #f9a8d4; box-shadow: 0 0 0 .25rem rgba(236,72,153,.2); }
+        .btn-outline-secondary { border-color: #fbcfe8; color: #be185d; }
+        .btn-outline-secondary:hover { background-color: #fce7f3; color: #9d174d; }
     </style>
 </head>
 <body class="d-flex align-items-center justify-content-center py-5">
