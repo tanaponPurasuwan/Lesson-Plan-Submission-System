@@ -1,0 +1,8 @@
+# ป้องกันการรัน PHP ใน uploads folder
+<FilesMatch "\.php$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# ป้องกัน directory listing
+Options -Indexes

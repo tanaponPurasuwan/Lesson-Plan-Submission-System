@@ -1,0 +1,17 @@
+# Database credentials — ห้าม commit ขึ้น repo
+config/db.local.php
+
+# Utility / debug scripts ที่ควรลบทิ้งแล้ว
+database/fix_passwords.php
+database/generate_hash.php
+database/test_connection.php
+database/setup_user.sql
+
+# Uploaded files
+uploads/assessments/*/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
